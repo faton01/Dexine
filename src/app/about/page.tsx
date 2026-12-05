@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { about, site } from "@/content/site";
+import { about } from "@/content/site";
 import { artworks } from "@/content/artworks";
 import { ArtImage } from "@/components/ArtImage";
 
@@ -25,7 +25,7 @@ export default function AboutPage() {
         <figure className="about__portrait">
           <ArtImage img={about.portrait} priority sizes="(max-width: 900px) 100vw, 45vw" placeholderRatio="3 / 4" />
         </figure>
-        <p className="about__intro lede">{about.intro}</p>
+        <p className="about__intro lede">{about.aboutIntro}</p>
       </section>
 
       <section className="about__body">
@@ -53,7 +53,6 @@ export default function AboutPage() {
         </figure>
         <blockquote className="about__quote">
           <p>&ldquo;{about.quote}&rdquo;</p>
-          <footer className="mono">— {site.artist}</footer>
         </blockquote>
       </section>
 

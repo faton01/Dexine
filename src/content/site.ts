@@ -51,17 +51,17 @@ export const home = {
 
 /** Placeholder content for the About page. Every field is editable. */
 export const about = {
-  intro: "[Short opening line in the artist's own words.]",
+  intro: "An Istanbul-based artist exploring the human figure, movement, colour and the unexpected beauty of everyday moments.",
   bio: [
-    "[Biography paragraph one — to be supplied by Deniz Itak.]",
-    "[Biography paragraph two — practice, influences, where the work is made.]",
+    "I'm Deniz Itak, an Istanbul-based artist and architect with a love for painting, visual storytelling and everyday aesthetics.",
+    "My work explores the human figure, gestures, movement and the details of everyday life. I am drawn to expressive compositions, unexpected perspectives and bold colour combinations. Through painting, I enjoy transforming ordinary observations into something playful, personal and open to interpretation.",
+    "DEXINE is an extension of this world, a space where my original artworks become prints and objects to live with and experience.",
   ],
-  quote: "[A sentence from the artist about the work.]",
-  based: "[City]",
+  quote: "I paint what catches my eye, what stays in my mind, and everything in between.",
+  based: "Istanbul, Turkiye",
   facts: [
-    { label: "based in", value: "[City]" },
-    { label: "works in", value: "[Medium — e.g. acrylic / oil on canvas]" },
-    { label: "studio", value: "[Studio location]" },
+    { label: "based in", value: "Istanbul, Turkiye" },
+    { label: "works in", value: "acrylic / oil on canvas / paper" },
   ],
   /** Portrait used on the About page and the homepage artist teaser. */
   portrait: {

@@ -49,7 +49,6 @@ export default function AboutPage() {
           <ArtImage img={about.withPaintings} sizes="(max-width: 800px) 100vw, 42vw" placeholderRatio="9 / 16" />
           <figcaption className="caption">
             <span className="mono muted">in the studio</span>
-            {site.artist}
           </figcaption>
         </figure>
         <blockquote className="about__quote">

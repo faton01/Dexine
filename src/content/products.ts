@@ -78,6 +78,4 @@ export const products: Product[] = [
   // high-resolution photo or scan of the painting alone is supplied.
   printOf("painting-04", { draft: true, collections: ["first-edition", "bodies-and-hands"] }),
   printOf("painting-05", { collections: ["first-edition", "bodies-and-hands"] }),
-  printOf("painting-06", { collections: ["first-edition", "bodies-and-hands"] }),
-  printOf("painting-07", { collections: ["first-edition", "bodies-and-hands"] }),
 ];

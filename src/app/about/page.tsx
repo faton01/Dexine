@@ -17,15 +17,15 @@ export default function AboutPage() {
     <div className="about">
       <section className="about__open">
         <span className="mono">the artist</span>
-        <h1 className="about__name">
-          Deniz
-          <br />
-          <span className="about__name-2">Itak</span>
-        </h1>
         <figure className="about__portrait">
-          <ArtImage img={about.portrait} priority sizes="(max-width: 900px) 100vw, 45vw" placeholderRatio="3 / 4" />
+          <ArtImage img={about.withPaintings} priority sizes="(max-width: 800px) 80vw, 34vw" placeholderRatio="9 / 16" />
         </figure>
-        <p className="about__intro lede">{about.aboutIntro}</p>
+        <div className="about__hello">
+          <h1 className="about__hey">
+            hey <span className="blue">&lt;3</span>
+          </h1>
+          <p className="about__intro lede">{about.aboutIntro}</p>
+        </div>
       </section>
 
       <section className="about__body">
@@ -46,7 +46,7 @@ export default function AboutPage() {
 
       <section className="about__pair">
         <figure className="about__pair-img">
-          <ArtImage img={about.withPaintings} sizes="(max-width: 800px) 100vw, 42vw" placeholderRatio="9 / 16" />
+          <ArtImage img={about.portrait} sizes="(max-width: 800px) 100vw, 42vw" placeholderRatio="3 / 4" />
           <figcaption className="caption">
             <span className="mono muted">in the studio</span>
           </figcaption>
